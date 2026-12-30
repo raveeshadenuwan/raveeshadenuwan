@@ -1,18 +1,21 @@
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0F172A,100:0369A1&text=RAVEESHA%20DENUWAN&fontColor=E0F2FE&fontSize=46&fontAlignY=38&animation=fadeIn&desc=CYBER%20SECURITY%20%7C%20COMPUTING%20%7C%20DEVELOPMENT&descAlignY=60&descSize=15" alt="Raveesha Denuwan profile header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0F172A,100:0369A1&text=RAVEESHA%20DENUWAN&fontColor=E0F2FE&fontSize=46&fontAlignY=38&animation=twinkling&desc=CYBER%20SECURITY%20%7C%20COMPUTING%20%7C%20DEVELOPMENT&descAlignY=60&descSize=15" alt="Raveesha Denuwan" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=50&lines=Cyber+Security+Student;Exploring+Network+Defence;Learning+Linux+and+Python;Building+Practical+Projects" alt="Animated introduction" />
 
 <p>
-  <img src="https://img.shields.io/badge/FOCUS-CYBER%20SECURITY-0F172A?style=for-the-badge&logo=hackthebox&logoColor=00FF9C" alt="Cyber Security focus" />
-  <img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Sri Lanka" />
-  <img src="https://komarev.com/ghpvc/?username=raveeshadenuwan&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS" alt="Profile views" />
+<img src="https://img.shields.io/badge/FOCUS-CYBER%20SECURITY-0F172A?style=for-the-badge&logo=hackthebox&logoColor=00FF9C" alt="Cyber Security focus" />
+<img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Sri Lanka" />
+<img src="https://komarev.com/ghpvc/?username=raveeshadenuwan&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=1800&pause=2500&color=4ADE80&background=020617&multiline=true&vCenter=true&width=680&height=190&lines=%24+whoami;raveesha_denuwan+%7C+cyber+security+student;%24+cat+focus.txt;network+defence+%2F+security+analysis+%2F+linux;%24+.%2Flearn.sh+--daily;%5B%2B%5D+labs+%5B%2B%5D+python+%5B%2B%5D+networking" alt="Animated terminal" />
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `whoami`
 
@@ -25,7 +28,7 @@ Computing student at CINEC Campus, specialising in Cyber Security. Interested in
 - 💻 Python and web development
 - 🧪 Practical labs and project-based learning
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `tech_stack`
 
@@ -43,7 +46,8 @@ Computing student at CINEC Campus, specialising in Cyber Security. Interested in
 
 </div>
 
-### Areas of study
+<details>
+<summary><b>📚 Areas of study (click to open)</b></summary>
 
 | Area | Topics |
 |---|---|
@@ -54,7 +58,9 @@ Computing student at CINEC Campus, specialising in Cyber Security. Interested in
 | Web Development | HTML, CSS, PHP |
 | Databases | MySQL, relational database design |
 
----
+</details>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `certifications_and_learning`
 
@@ -63,7 +69,9 @@ Computing student at CINEC Campus, specialising in Cyber Security. Interested in
 <img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Networks-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Introduction to Networks" />
 <img src="https://img.shields.io/badge/Cisco-SRWE-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco SRWE" />
 <img src="https://img.shields.io/badge/Cisco-Enterprise%20Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Enterprise Networking" />
+
 <br/>
+
 <img src="https://img.shields.io/badge/Fortinet-Certified%20in%20Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet Certified in Cybersecurity" />
 <img src="https://img.shields.io/badge/Python-Essentials-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Essentials" />
 <img src="https://img.shields.io/badge/Linux-Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Essentials" />
@@ -72,29 +80,29 @@ Computing student at CINEC Campus, specialising in Cyber Security. Interested in
 
 Other learning areas include Junior Cybersecurity Analyst, Cybersecurity Defense Analyst, Ethical Hacker, JavaScript Essentials and IT support.
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `project_lab`
 
-A selection of academic and personal development work. Project status and source links can be added as each repository is published.
+A selection of academic and personal development work.
 
-| Project | Summary |
-|---|---|
-| MediCare Plus | Healthcare website and relational database project |
-| Student Feedback System | Student feedback and issue-reporting platform |
-| StockPocket | Offline-first stock management application |
-| KnowOne | Information and learning application |
-| CyberGuard Lite | Cyber security application concept |
+| Project | Summary | Status |
+|---|---|---|
+| 🏥 MediCare Plus | Healthcare website and relational database project | In Progress |
+| 📝 Student Feedback System | Student feedback and issue-reporting platform | In Progress |
+| 📦 StockPocket | Offline-first stock management application | Development |
+| 💡 KnowOne | Information and learning application | Development |
+| 🛡️ CyberGuard Lite | Cyber security application concept | Development |
 
 <div align="center">
 
 <a href="https://github.com/raveeshadenuwan?tab=repositories">
-  <img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
+<img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
 </a>
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `github_analytics`
 
@@ -105,59 +113,52 @@ A selection of academic and personal development work. Project status and source
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=raveeshadenuwan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+<img width="70%" src="https://streak-stats.demolab.com?user=raveeshadenuwan&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+
+<br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raveeshadenuwan&bg_color=0b1220&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" />
 
 </div>
 
----
-
-## `contribution_activity`
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raveeshadenuwan&bg_color=0b1220&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `contribution_snake`
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake.svg" />
-  <img alt="GitHub contribution snake animation" width="100%" src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake.svg" />
-</picture>
+<img src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
 ## `connect`
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/raveesha-denuwan-820953242">
-  <img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+<img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+
 <a href="https://github.com/raveeshadenuwan">
-  <img src="https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+<img src="https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
+
 <a href="https://raveeshadenuwan.github.io/raveesha.me/">
-  <img src="https://img.shields.io/badge/Portfolio-VISIT-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+<img src="https://img.shields.io/badge/Portfolio-VISIT-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
+
 <a href="mailto:nilealex8@gmail.com">
-  <img src="https://img.shields.io/badge/Email-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+<img src="https://img.shields.io/badge/Email-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
-</div>
+<br/>
 
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Keep+Learning.;Keep+Building.;Keep+Exploring.;Keep+Securing." alt="Closing typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Keep+Learning.;Keep+Building.;Keep+Exploring.;Keep+Securing" alt="Closing animation" />
 
 **Thanks for visiting my profile.**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=110&section=footer" alt="Footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=110&section=footer" alt="" />
 
 </div>
