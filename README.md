@@ -123,16 +123,6 @@ A selection of academic and personal development work.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
-## `contribution_snake`
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" alt="GitHub contribution snake animation" width="100%" />
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
-
 ## `connect`
 
 <div align="center">
