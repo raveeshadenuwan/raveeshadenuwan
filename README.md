@@ -86,9 +86,9 @@ Other learning areas include Junior Cybersecurity Analyst, Cybersecurity Defense
 
 A selection of academic and personal development work.
 
-| Project | Summary | Status |
+| Project | Description | Status |
 |---|---|---|
-| 🏥 MediCare Plus | Healthcare website and relational database project | In Progress |
+| 🏥 MediCare Plus | Healthcare website and relational database | In Progress |
 | 📝 Student Feedback System | Student feedback and issue-reporting platform | In Progress |
 | 📦 StockPocket | Offline-first stock management application | Development |
 | 💡 KnowOne | Information and learning application | Development |
@@ -104,12 +104,68 @@ A selection of academic and personal development work.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
 
+## `my_digital_creations`
+
+Interactive websites, 3D experiences and digital concepts.
+
+<div align="center">
+
+<a href="https://aquvia.ai.studio/">
+<img src="https://img.shields.io/badge/AQUVIA-3D%20BRAND%20EXPERIENCE-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AQUVIA" />
+</a>
+
+<br/>
+
+<a href="https://aurex-interactive-3d-gaming-laptop-showcase.ai.studio/">
+<img src="https://img.shields.io/badge/AUREX-3D%20LAPTOP%20SHOWCASE-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="AUREX" />
+</a>
+
+<br/>
+
+<a href="https://explorehub-956691206178.asia-southeast1.run.app/">
+<img src="https://img.shields.io/badge/EXPLOREHUB-DIGITAL%20EXPLORATION-0891B2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="ExploreHub" />
+</a>
+
+<br/>
+
+<a href="https://cinec-interactive-digital-campus.ai.studio/">
+<img src="https://img.shields.io/badge/CINEC-INTERACTIVE%20CAMPUS-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CINEC Interactive Campus" />
+</a>
+
+<br/>
+
+<a href="https://denuwan.ai.studio/">
+<img src="https://img.shields.io/badge/DENUWAN-PERSONAL%20PROJECT-475569?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Denuwan" />
+</a>
+
+<br/>
+
+<a href="https://untitled-6644.ai.studio/">
+<img src="https://img.shields.io/badge/UNTITLED-EXPERIMENTAL%20PROJECT-64748B?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Untitled project" />
+</a>
+
+</div>
+
+### Project directory
+
+| Project | Description | Live website |
+|---|---|---|
+| AQUVIA | Futuristic 3D beverage brand experience | [Visit ↗](https://aquvia.ai.studio/) |
+| AUREX | Interactive 3D gaming laptop showcase | [Visit ↗](https://aurex-interactive-3d-gaming-laptop-showcase.ai.studio/) |
+| ExploreHub | Interactive digital exploration platform | [Visit ↗](https://explorehub-956691206178.asia-southeast1.run.app/) |
+| CINEC Interactive Campus | Digital campus experience | [Visit ↗](https://cinec-interactive-digital-campus.ai.studio/) |
+| Denuwan | Personal digital project | [Visit ↗](https://denuwan.ai.studio/) |
+| Untitled | Experimental web project | [Visit ↗](https://untitled-6644.ai.studio/) |
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=3&color=0:020617,50:38BDF8,100:020617" alt="" />
+
 ## `github_analytics`
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raveeshadenuwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raveeshadenuwan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img width="49%" src="https://github-stats-extended.vercel.app/api?username=raveeshadenuwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+
+<img width="49%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=raveeshadenuwan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
 
 <br/>
 
