@@ -1,102 +1,161 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=220&section=header&text=Raveesha%20Denuwan&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Cyber%20Security%20Student%20%7C%20Developer&descAlignY=55&descSize=18" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:020617,40:0F172A,100:0369A1&text=RAVEESHA%20DENUWAN&fontColor=E0F2FE&fontSize=48&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=1" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Cyber+Security+Student;Aspiring+Security+Analyst;Networking+%7C+Linux+%7C+Python;Learning+%2C+Building+%2C+Securing" alt="Typing animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Cyber+Security+Student;Aspiring+Security+Analyst;Networking+%7C+Linux+%7C+Python;Learning+to+Build+and+Secure+Systems" />
+
+<p>
+  <img src="https://img.shields.io/badge/Focus-Cyber%20Security-0F172A?style=for-the-badge&logo=hackthebox&logoColor=00FF9C" />
+  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" />
+  <img src="https://komarev.com/ghpvc/?username=raveeshadenuwan&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS" />
+</p>
 
 </div>
 
 ---
 
-## About Me
+<h2 align="center">「 ABOUT ME 」</h2>
 
-I'm a Computing student specialising in Cyber Security at CINEC Campus.
+```text
+Name       : Raveesha Denuwan
+Education  : HND in Computing
+Speciality : Cyber Security
+Institution: CINEC Campus
+Interests  : Cyber Security, Networking, Development
+Goal       : Build practical technology solutions
+```
 
-- 🎓 Studying Higher National Diploma in Computing
-- 🔐 Interested in Cyber Security and Network Defence
-- 🌐 Learning Networking and System Administration
-- 🐧 Working with Linux environments
-- 💻 Exploring Python and software development
-- 🚀 Building practical projects and improving technical skills
+I'm a Computing student specialising in Cyber Security. My interests include network defence, Linux environments, security technologies and software development.
+
+I enjoy learning how systems work, exploring technical challenges and developing practical projects.
 
 ---
 
-## Technical Skills
+<h2 align="center">「 TECHNICAL ARSENAL 」</h2>
+
+<h3 align="center">Programming & Web Development</h3>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,php,mysql,linux,kali,ubuntu,windows,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,php,mysql&theme=dark" />
 
 </div>
 
-### Areas of Interest
-
-- Cyber Security
-- Network Security
-- Ethical Hacking
-- Linux Administration
-- Database Management
-- Web Development
-- IT Support
-
----
-
-## Certifications and Learning
-
-- Cisco Networking Academy learning pathways
-- CCNA: Introduction to Networks
-- CCNA: Switching, Routing, and Wireless Essentials
-- CCNA: Enterprise Networking, Security, and Automation
-- Fortinet Certified in Cybersecurity
-- Junior Cybersecurity Analyst
-- Cybersecurity Defense Analyst
-- Ethical Hacker
-- Python Essentials 1 and 2
-- Linux Essentials
-- JavaScript Essentials 1
-
----
-
-## Projects
-
-### Current and Learning Projects
-
-| Project | Description |
-|---|---|
-| MediCare Plus | Healthcare website and database project |
-| Student Feedback System | Student issue reporting and feedback platform |
-| CyberGuard Lite | Cybersecurity-focused application concept |
-| StockPocket | Offline-first stock management application |
-| KnowOne | Information and learning application |
-
----
-
-## GitHub Statistics
+<h3 align="center">Cyber Security & Operating Systems</h3>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=raveeshadenuwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raveeshadenuwan&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=raveeshadenuwan&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,windows,bash&theme=dark" />
 
 </div>
 
----
-
-## Contribution Snake 🐍
+<h3 align="center">Development Tools</h3>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake animation" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vim,figma&theme=dark" />
 
 </div>
 
 ---
 
-## Connect With Me
+<h2 align="center">「 AREAS OF INTEREST 」</h2>
+
+<div align="center">
+
+| Field | Interests |
+|:---|:---|
+| 🔐 Cyber Security | Security Analysis, Ethical Hacking |
+| 🌐 Networking | Routing, Switching, Network Defence |
+| 🐧 Linux | Linux Administration, Command Line |
+| 💻 Development | Python, Web Development |
+| 🗄️ Databases | MySQL, Database Design |
+| 🛡️ Defence | Security Monitoring, Threat Awareness |
+
+</div>
+
+---
+
+<h2 align="center">「 CERTIFICATIONS & LEARNING 」</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Networks-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Cisco-SRWE-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+<img src="https://img.shields.io/badge/Cisco-Enterprise%20Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Fortinet-Certified%20in%20Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
+
+<img src="https://img.shields.io/badge/Python-Essentials-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Linux-Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+<img src="https://img.shields.io/badge/Ethical-Hacker-111827?style=for-the-badge&logo=kalilinux&logoColor=white" />
+
+</div>
+
+---
+
+<h2 align="center">「 PROJECT LAB 」</h2>
+
+<div align="center">
+
+<a href="https://github.com/raveeshadenuwan">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=raveeshadenuwan&repo=medicare-plus&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/raveeshadenuwan">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=raveeshadenuwan&repo=stockpocket&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+**Other development work**
+
+- Student Feedback and Issue Reporting System
+- CyberGuard Lite
+- KnowOne
+
+*Project cards above use example repository names. Change them to the exact public repository names when available.*
+
+---
+
+<h2 align="center">「 GITHUB ANALYTICS 」</h2>
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raveeshadenuwan&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raveeshadenuwan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=raveeshadenuwan&theme=tokyonight&hide_border=true&mode=weekly" />
+
+</div>
+
+---
+
+<h2 align="center">「 CONTRIBUTION ACTIVITY 」</h2>
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=raveeshadenuwan&bg_color=0b1220&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" width="100%" />
+
+</div>
+
+---
+
+<h2 align="center">「 SNAKE CONTRIBUTION 」</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+
+</div>
+
+---
+
+<h2 align="center">「 CONNECT 」</h2>
 
 <div align="center">
 
@@ -108,12 +167,12 @@ I'm a Computing student specialising in Cyber Security at CINEC Campus.
 <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
-<a href="mailto:nilealex8@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://raveeshadenuwan.github.io/raveesha.me/">
+<img src="https://img.shields.io/badge/Portfolio-Explore-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" />
 </a>
 
-<a href="https://raveeshadenuwan.github.io/raveesha.me/">
-<img src="https://img.shields.io/badge/Portfolio-Visit-38BDF8?style=for-the-badge&logo=googlechrome&logoColor=white" />
+<a href="mailto:nilealex8@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 </div>
@@ -122,10 +181,12 @@ I'm a Computing student specialising in Cyber Security at CINEC Campus.
 
 <div align="center">
 
-### Learning. Building. Securing.
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Think+Like+an+Engineer;Learn+Like+a+Researcher;Build+Like+a+Developer;Secure+Like+a+Defender" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1200&color=38BDF8&center=true&vCenter=true&width=500&lines=Keep+Learning;Keep+Building;Keep+Exploring;Keep+Securing" />
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=120&section=footer&animation=fadeIn" width="100%" />
+**Thanks for visiting my GitHub profile!**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=120&section=footer" />
 
 </div>
