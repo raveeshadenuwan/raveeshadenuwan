@@ -1,192 +1,163 @@
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=240&color=0:020617,40:0F172A,100:0369A1&text=RAVEESHA%20DENUWAN&fontColor=E0F2FE&fontSize=48&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=1" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:020617,45:0F172A,100:0369A1&text=RAVEESHA%20DENUWAN&fontColor=E0F2FE&fontSize=46&fontAlignY=38&animation=fadeIn&desc=CYBER%20SECURITY%20%7C%20COMPUTING%20%7C%20DEVELOPMENT&descAlignY=60&descSize=15" alt="Raveesha Denuwan profile header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=700&height=50&lines=Cyber+Security+Student;Aspiring+Security+Analyst;Networking+%7C+Linux+%7C+Python;Learning+to+Build+and+Secure+Systems" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=18&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=680&height=50&lines=Cyber+Security+Student;Exploring+Network+Defence;Learning+Linux+and+Python;Building+Practical+Projects" alt="Animated introduction" />
 
 <p>
-  <img src="https://img.shields.io/badge/Focus-Cyber%20Security-0F172A?style=for-the-badge&logo=hackthebox&logoColor=00FF9C" />
-  <img src="https://img.shields.io/badge/Location-Sri%20Lanka-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" />
-  <img src="https://komarev.com/ghpvc/?username=raveeshadenuwan&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/FOCUS-CYBER%20SECURITY-0F172A?style=for-the-badge&logo=hackthebox&logoColor=00FF9C" alt="Cyber Security focus" />
+  <img src="https://img.shields.io/badge/BASED%20IN-SRI%20LANKA-0F172A?style=for-the-badge&logo=googlemaps&logoColor=38BDF8" alt="Sri Lanka" />
+  <img src="https://komarev.com/ghpvc/?username=raveeshadenuwan&style=for-the-badge&color=0369A1&label=PROFILE+VIEWS" alt="Profile views" />
 </p>
 
 </div>
 
 ---
 
-<h2 align="center">「 ABOUT ME 」</h2>
+## `whoami`
 
-```text
-Name       : Raveesha Denuwan
-Education  : HND in Computing
-Speciality : Cyber Security
-Institution: CINEC Campus
-Interests  : Cyber Security, Networking, Development
-Goal       : Build practical technology solutions
-```
+Computing student at CINEC Campus, specialising in Cyber Security. Interested in understanding how networks, operating systems and applications work, and how they can be protected.
 
-I'm a Computing student specialising in Cyber Security. My interests include network defence, Linux environments, security technologies and software development.
-
-I enjoy learning how systems work, exploring technical challenges and developing practical projects.
+- 🎓 Higher National Diploma in Computing, Cyber Security
+- 🔐 Cyber security, network defence and security analysis
+- 🌐 Networking, routing and switching
+- 🐧 Linux environments and system administration
+- 💻 Python and web development
+- 🧪 Practical labs and project-based learning
 
 ---
 
-<h2 align="center">「 TECHNICAL ARSENAL 」</h2>
-
-<h3 align="center">Programming & Web Development</h3>
+## `tech_stack`
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,php,mysql&theme=dark" />
-
-</div>
-
-<h3 align="center">Cyber Security & Operating Systems</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,windows,bash&theme=dark" />
-
-</div>
-
-<h3 align="center">Development Tools</h3>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,vim,figma&theme=dark" />
-
-</div>
-
----
-
-<h2 align="center">「 AREAS OF INTEREST 」</h2>
-
-<div align="center">
-
-| Field | Interests |
-|:---|:---|
-| 🔐 Cyber Security | Security Analysis, Ethical Hacking |
-| 🌐 Networking | Routing, Switching, Network Defence |
-| 🐧 Linux | Linux Administration, Command Line |
-| 💻 Development | Python, Web Development |
-| 🗄️ Databases | MySQL, Database Design |
-| 🛡️ Defence | Security Monitoring, Threat Awareness |
-
-</div>
-
----
-
-<h2 align="center">「 CERTIFICATIONS & LEARNING 」</h2>
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Networks-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Cisco-SRWE-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Cisco-Enterprise%20Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Fortinet-Certified%20in%20Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" />
-
-<img src="https://img.shields.io/badge/Python-Essentials-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Linux-Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-<img src="https://img.shields.io/badge/Ethical-Hacker-111827?style=for-the-badge&logo=kalilinux&logoColor=white" />
-
-</div>
-
----
-
-<h2 align="center">「 PROJECT LAB 」</h2>
-
-<div align="center">
-
-<a href="https://github.com/raveeshadenuwan">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raveeshadenuwan&repo=medicare-plus&theme=tokyonight&hide_border=true" />
-</a>
-
-<a href="https://github.com/raveeshadenuwan">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=raveeshadenuwan&repo=stockpocket&theme=tokyonight&hide_border=true" />
-</a>
-
-</div>
-
-**Other development work**
-
-- Student Feedback and Issue Reporting System
-- CyberGuard Lite
-- KnowOne
-
-*Project cards above use example repository names. Change them to the exact public repository names when available.*
-
----
-
-<h2 align="center">「 GITHUB ANALYTICS 」</h2>
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raveeshadenuwan&show_icons=true&include_all_commits=true&count_private=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raveeshadenuwan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" />
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,php,mysql&theme=dark" alt="Programming and web technologies" />
 
 <br/>
 
-<img width="70%" src="https://streak-stats.demolab.com?user=raveeshadenuwan&theme=tokyonight&hide_border=true&mode=weekly" />
+<img src="https://skillicons.dev/icons?i=linux,kali,ubuntu,windows,bash&theme=dark" alt="Operating systems and command line" />
+
+<br/>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma&theme=dark" alt="Development tools" />
 
 </div>
 
+### Areas of study
+
+| Area | Topics |
+|---|---|
+| Cyber Security | Security fundamentals, ethical hacking, defence |
+| Networking | TCP/IP, routing, switching, network services |
+| Operating Systems | Linux, Windows, command-line tools |
+| Programming | Python, Java, JavaScript |
+| Web Development | HTML, CSS, PHP |
+| Databases | MySQL, relational database design |
+
 ---
 
-<h2 align="center">「 CONTRIBUTION ACTIVITY 」</h2>
+## `certifications_and_learning`
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=raveeshadenuwan&bg_color=0b1220&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" width="100%" />
+<img src="https://img.shields.io/badge/Cisco-Introduction%20to%20Networks-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Introduction to Networks" />
+<img src="https://img.shields.io/badge/Cisco-SRWE-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco SRWE" />
+<img src="https://img.shields.io/badge/Cisco-Enterprise%20Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Enterprise Networking" />
+<br/>
+<img src="https://img.shields.io/badge/Fortinet-Certified%20in%20Cybersecurity-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="Fortinet Certified in Cybersecurity" />
+<img src="https://img.shields.io/badge/Python-Essentials-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Essentials" />
+<img src="https://img.shields.io/badge/Linux-Essentials-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux Essentials" />
 
 </div>
 
+Other learning areas include Junior Cybersecurity Analyst, Cybersecurity Defense Analyst, Ethical Hacker, JavaScript Essentials and IT support.
+
 ---
 
-<h2 align="center">「 SNAKE CONTRIBUTION 」</h2>
+## `project_lab`
+
+A selection of academic and personal development work. Project status and source links can be added as each repository is published.
+
+| Project | Summary |
+|---|---|
+| MediCare Plus | Healthcare website and relational database project |
+| Student Feedback System | Student feedback and issue-reporting platform |
+| StockPocket | Offline-first stock management application |
+| KnowOne | Information and learning application |
+| CyberGuard Lite | Cyber security application concept |
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" width="100%" alt="GitHub contribution snake" />
+<a href="https://github.com/raveeshadenuwan?tab=repositories">
+  <img src="https://img.shields.io/badge/VIEW-ALL%20REPOSITORIES-0EA5E9?style=for-the-badge&logo=github&logoColor=white" alt="View repositories" />
+</a>
 
 </div>
 
 ---
 
-<h2 align="center">「 CONNECT 」</h2>
+## `github_analytics`
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=raveeshadenuwan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raveeshadenuwan&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages" />
+
+<br/>
+
+<img width="70%" src="https://streak-stats.demolab.com?user=raveeshadenuwan&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+</div>
+
+---
+
+## `contribution_activity`
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=raveeshadenuwan&bg_color=0b1220&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+
+</div>
+
+## `contribution_snake`
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" width="100%" src="https://raw.githubusercontent.com/raveeshadenuwan/raveeshadenuwan/output/github-snake.svg" />
+</picture>
+
+</div>
+
+---
+
+## `connect`
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/raveesha-denuwan-820953242">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
-
 <a href="https://github.com/raveeshadenuwan">
-<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-FOLLOW-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
-
 <a href="https://raveeshadenuwan.github.io/raveesha.me/">
-<img src="https://img.shields.io/badge/Portfolio-Explore-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-VISIT-0284C7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
 </a>
-
 <a href="mailto:nilealex8@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-CONTACT-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
 </div>
 
----
-
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3500&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=Think+Like+an+Engineer;Learn+Like+a+Researcher;Build+Like+a+Developer;Secure+Like+a+Defender" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=560&lines=Keep+Learning.;Keep+Building.;Keep+Exploring.;Keep+Securing." alt="Closing typing animation" />
 
-<br/>
+**Thanks for visiting my profile.**
 
-**Thanks for visiting my GitHub profile!**
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=120&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:075985,100:2563EB&height=110&section=footer" alt="Footer" />
 
 </div>
